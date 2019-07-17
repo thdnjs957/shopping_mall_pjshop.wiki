@@ -1,6 +1,6 @@
 |시나리오|API 목록|url|explan|예상일정|예상소요시간|개발일정|개발시간|링크|
 |---------|-----------|-------|-----------|------------|---------|---------|------------|---------|
-|사용자 시나리오|회원가입 API|POST /user/join|회원가입|07월 16일|30min|07 16일|30min|[설명](https://github.com/thdnjs957/shopping_mall_pjshop/wiki/joinAPI)|
+|사용자 시나리오|회원가입 API|POST /user/join|회원가입|07월 16일|30min|07월 16일|30min|[설명](https://github.com/thdnjs957/shopping_mall_pjshop/wiki/joinAPI)|
 ||로그인 API|POST /user/login|로그인|07월 16일||||[설명](https://github.com/thdnjs957/shopping_mall_pjshop/wiki/loginAPI)|
 ||회원정보수정 API|POST /user/update|회원 정보 수정|07월 16일||||[설명](https://github.com/thdnjs957/shopping_mall_pjshop/wiki/updateAPI)|
 ||회원중복체크 API|GET /user/checkId||07월 16일||||[설명](https://github.com/thdnjs957/shopping_mall_pjshop/wiki/checkEmailAPI)|
@@ -10,7 +10,7 @@
 |||GET /basket|장바구니 조희||
 |||DELETE /basket|장바구니 삭제||
 ||배송 관리 API|GET /addr|배송지 목록 조회|07월 17일|
-|||POST /addr|배송지 등록|07월 78일|
+|||POST /addr|배송지 등록|07월 18일|
 |||PUT /addr|배송지 수정|07월 17일|
 |||DELETE /addr|배송지 삭제|07월 17일|
 ||상품 조회 API|GET /product/{category_no}|상품 조회|07월 18일|
