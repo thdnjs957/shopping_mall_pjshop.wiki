@@ -1,9 +1,9 @@
 |시나리오|API 목록|url|explan|예상일정|예상소요시간|개발일정|개발시간|링크|
 |---------|-----------|-------|-----------|------------|---------|---------|------------|---------|
 |사용자 시나리오|회원가입 API|POST /user/join|회원가입|07월 16일|30min|07 16일|30min|[설명](https://github.com/thdnjs957/shopping_mall_pjshop/wiki/joinAPI)|
-||로그인 API|POST /user/login|로그인|07월 16일|
-||회원정보수정 API|POST /user/update|회원 정보 수정|07월 16일|
-||회원주문체크 API|GET /user/checkId||07월 16일|
+||로그인 API|POST /user/login|로그인|07월 16일||||https://github.com/thdnjs957/shopping_mall_pjshop/wiki/loginAPI|
+||회원정보수정 API|POST /user/update|회원 정보 수정|07월 16일||||https://github.com/thdnjs957/shopping_mall_pjshop/wiki/updateAPI|
+||회원중복체크 API|GET /user/checkId||07월 16일||||https://github.com/thdnjs957/shopping_mall_pjshop/wiki/checkEmailAPI|
 ||회원 주문 API|POST /order|주문하기||
 |||GET /order|주문내역 확인||
 ||회원 장바구니 API|POST /basket|장바구니 담기||
