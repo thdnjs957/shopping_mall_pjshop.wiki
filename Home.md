@@ -10,7 +10,7 @@
 |||GET /basket|장바구니 조희||
 |||DELETE /basket|장바구니 삭제||
 ||배송 관리 API|GET /addr|배송지 목록 조회|07월 17일|
-|||POST /addr|배송지 등록|07월 18일|
+|||POST /addr/register|배송지 등록|07월 18일|
 |||PUT /addr|배송지 수정|07월 17일|
 |||DELETE /addr|배송지 삭제|07월 17일|
 ||상품 조회 API|GET /product/{category_no}|상품 조회|07월 18일|
@@ -21,7 +21,7 @@
 |||PUT /product|상품 수정||
 |||DELETE /product|상품 삭제||
 ||카테고리 관리 API|GET /category|카테고리 조회||
-|||POST /category|카테고리 등록||
+|||POST /category/register|카테고리 등록||
 |||PUT /category|카테고리 수정||
 |||DELETE /category|카테고리 삭제||
 ||회원 관리 API|GET /userManage|회원 조회||
