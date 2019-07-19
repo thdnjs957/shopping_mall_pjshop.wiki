@@ -26,3 +26,4 @@
 |||DELETE /category|카테고리 삭제||
 ||회원 관리 API|GET /userManage|회원 조회||
 |||POST /userManage/searchUser|회원 검색 후 조회||
+|　　　　|　　　　　　　　|　　　　　　　　|　　　　　　　　|　　　　　　　|　　　　　　|　　　　　　|　　　　　　|　　　　　　　|
